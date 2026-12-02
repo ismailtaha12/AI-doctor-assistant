@@ -37,9 +37,6 @@ The application uses **Clerk** for user authentication, allowing doctors to secu
 
 The application includes subscription-based access using Clerk billing. Users without an active subscription are shown the available plans before accessing the consultation workflow.
 
-### 🗄️ Consultation Data
-
-PostgreSQL is used to store application and consultation data, providing a foundation for maintaining consultation history and expanding the application in future versions.
 
 ---
 
@@ -50,7 +47,6 @@ PostgreSQL is used to store application and consultation data, providing a found
 | Frontend | Next.js, React, TypeScript |
 | Styling | Tailwind CSS |
 | Backend | FastAPI, Python |
-| Database | PostgreSQL |
 | AI | OpenRouter |
 | Speech-to-Text | Deepgram |
 | Authentication | Clerk |
@@ -88,9 +84,7 @@ PostgreSQL is used to store application and consultation data, providing a found
                            │
                            ▼
                     Doctor Review
-                           │
-                           ▼
-                     PostgreSQL
+                     
 ```
 
 ## AI Workflow
