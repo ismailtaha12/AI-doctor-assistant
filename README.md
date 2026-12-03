@@ -4,6 +4,8 @@ MediNotes Pro is a side project and portfolio project exploring how AI can assis
 
 The project demonstrates how a physician-facing workflow could combine voice input, LLMs, structured documentation, authentication, and a backend API.
 
+<img width="1178" height="609" alt="image" src="https://github.com/user-attachments/assets/a4c7c8cf-93d0-4fad-8b5a-7740162dc999" />
+
 Disclaimer: This is an experimental side project for learning and demonstration purposes only. It must not be used for medical diagnosis, treatment, clinical decision-making, or real patient care. AI-generated content is not medical advice.
 
 ## Features
